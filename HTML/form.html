@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header></header>
+    <!--Forms in HTML: Used to collect data from the user-->
+    <main>
+        <form action="/action.php">
+            <!--INPUT type for form-->
+            <h3>Registration Form:</h3>
+            <input type="text" placeholder="username"><br><br>
+            <input type="password" placeholder="password"><br><br><hr>
+            <!--LABLE-->
+            <h4>Select your Class:</h4>
+            <!--FOR RADIO BUTTON-->
+            <label for="101">
+            <input type="radio" value="class XI" name="class" id="101">class XI  
+            </label>
+            <br><br>
+
+            <label for="102">
+            <input type="radio" value="class XII" name="class" id="102">class XII   
+            </label>
+            <br><br><hr>
+            <h4>Select Fav Subject:</h4>
+            <!--FOR CHECKBOX-->
+            <label for="Math">
+                <input type="checkbox" value="Math" name="subject" id="101">Math
+            </label>
+            <br><br>
+
+            <label for="Physics">
+                <input type="checkbox" value="Physics" name="subject" id="102">Physics
+            </label>
+            <br><br>
+
+            <label for="Chemistry">
+                <input type="checkbox" value="Chemistry" name="subject" id="103">Chemistry
+            </label>
+            <br><br>
+
+            <label for="Computer Science">
+                <input type="checkbox" value="Computer Science" name="subject" id="104">Computer Science
+            </label>
+            <br><br><hr>
+            <h4>Select your City</h4>
+            <select name="city">
+                <option value="Delhi">Delhi</option>
+                <option value="Banglore">Banglore</option>
+                <option value="Pune">Pune</option>
+                <option value="Mumbai">Mumbai</option>
+            </select>
+            <br><br><hr>
+            <!--TEXT-AREA:FOR FEEDBACK-->
+            <textarea name="feedback" id="101" placeholder="please give your valuable feedback here: " cols="35" rows="10"></textarea>
+            <br><br>
+            <input type="Submit" value="Submit"><hr>
+        </form><br>
+
+        <!--IFRAME TAG: To Show Website Inside Website-->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/HcOc7P5BMi4?si=DqvowJicq1zH7Dp9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen ></iframe>
+        <br><br><hr><br><br>
+
+        <iframe src="https://www.wikipedia.org/" frameborder="0" width="560" height="315"></iframe>
+
+        <br><br><hr><br><br>
+
+        <!--uploading an video from storage-->
+        <video src="/flashmob.mp4" controls loop autoplay width="560" height="315" >
+
+        </video>
+
+
+    </main>
+
+    <footer></footer>
+</body>
+</html>
